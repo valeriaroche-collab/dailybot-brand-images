@@ -30,7 +30,7 @@ logo helper). After that, the skill auto-activates whenever you ask for a
 Dailybot image.
 
 ```bash
-git clone https://github.com/<OWNER>/dailybot-brand-images.git \
+git clone https://github.com/valeriaroche-collab/dailybot-brand-images.git \
   ~/.cursor/skills/dailybot-brand-images \
   && cd ~/.cursor/skills/dailybot-brand-images \
   && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
