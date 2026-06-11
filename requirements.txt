@@ -1,0 +1,2 @@
+# Dependencies for editor/composite-logo.py
+Pillow>=10.0.0
