@@ -22,6 +22,18 @@ examples/           # good / bad reference images
 requirements.txt    # Python deps for the logo compositing helper
 ```
 
+## For your agent: install like this
+
+Paste this to your Cursor agent (it's deterministic — exact path + setup):
+
+> Clone this repo into `~/.cursor/skills/dailybot-brand-images` and then run
+> `bash install.sh`:
+> https://github.com/valeriaroche-collab/dailybot-brand-images
+
+Then reload Cursor. Ask for a Dailybot image and the skill activates.
+(Image *generation* requires your agent's image tool; the `bash install.sh`
+venv step is only for the logo-compositing helper.)
+
 ## Install
 
 Just tell your agent: **"Install this skill"** and give it this repo URL. The
